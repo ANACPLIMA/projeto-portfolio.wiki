@@ -2,7 +2,7 @@
 Baseado na ISO-29119-3. 
 
 Requisitos Testados:
-•	RN2
+•	RN3
 
 ID	Condição de Teste	Prioridade
 
