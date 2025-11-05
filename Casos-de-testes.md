@@ -1,10 +1,10 @@
-Caso de Teste
+
 Baseado na ISO-29119-3. 
 
 ID:	1
 Título:	Validar que o consumo é registrado ao informar alimento existente, quantidade válida e usuário autenticado
 Prioridade: Alta      
-Rastreabilidade: RN2 (Não é permitido registrar consumo de alimentos inexistentes ou com quantidade insuficiente em estoque)
+Rastreabilidade: RN3 (Não é permitido registrar consumo de alimentos inexistentes ou com quantidade insuficiente em estoque)
 Pré-Condições: Alimento existente no estoque com quantidade suficiente\n- Usuário autenticado (Dono da Casa)
 
 Passos	   Ação	                                                Resultados Esperados
@@ -22,7 +22,7 @@ ID:	2
 
 Título:	Validar que não é possível registrar consumo de alimento inexistente      
 Prioridade: Alta      
-Rastreabilidade: RN2
+Rastreabilidade: RN3
 Pré-Condições: Usuário autenticado (Dono da Casa)
 
 Passos	   Ação	                                                Resultados Esperados
@@ -37,7 +37,7 @@ ID:	3
 
 Título:	Validar que não é possível registrar consumo com quantidade maior que o estoque 
 Prioridade: Alta      
-Rastreabilidade:	RN2 
+Rastreabilidade: RN3 
 Pré-Condições:	Alimento existente no estoque/Usuário autenticado (Dono da Casa)
 
 Passos	   Ação	                                                Resultados Esperados
