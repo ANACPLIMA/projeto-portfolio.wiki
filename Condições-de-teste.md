@@ -6,7 +6,7 @@ Baseado na ISO-29119-3.
 
 ID	Condição de Teste	Prioridade
 
-#1	Não permitir registrar consumo de alimentos inexistentes	Alta
+###1	Não permitir registrar consumo de alimentos inexistentes	Alta
 #2	Não permitir registrar consumo de alimentos com quantidade insuficiente em estoque	Média
 3	Permitir registrar consumo apenas para usuários autenticados                      	Baixa
 4	Retornar mensagem de erro amigável ao tentar consumir alimento inexistente        	Alta
