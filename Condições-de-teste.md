@@ -1,8 +1,6 @@
 
 
 
-Baseado na **ISO-29119-3**
-
 ## Requisitos Testados
 - RN3
 
