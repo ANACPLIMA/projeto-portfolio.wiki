@@ -1,5 +1,5 @@
 
-# Condições de Teste
+# Casos de Teste
 
 Baseado na **ISO-29119-3**
 
