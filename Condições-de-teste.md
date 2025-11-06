@@ -18,3 +18,5 @@
 | 6 | Registrar corretamente o histórico de consumo | Média |
 | 7 | Não permitir consumo se não houver login | Alta |
 
+
+*Documento baseado na norma ISO/IEC/IEEE 29119-3 – Padrões de Teste de Software*
