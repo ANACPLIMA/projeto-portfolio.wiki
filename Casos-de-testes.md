@@ -1,8 +1,6 @@
 
 
 
-Baseado na **ISO-29119-3**
-
 ---
 
 ## **ID 1 – Validar que o consumo é registrado ao informar alimento existente, quantidade válida e usuário autenticado**
@@ -80,7 +78,7 @@ Baseado na **ISO-29119-3**
 
 ---
 
-🟩 *Documento baseado na norma ISO/IEC/IEEE 29119-3 – Padrões de Teste de Software*
+*Documento baseado na norma ISO/IEC/IEEE 29119-3 – Padrões de Teste de Software*
 
 
 
