@@ -1,15 +1,22 @@
 
-Baseado na ISO-29119-3. 
+# Condições de Teste
 
-Requisitos Testados:
-•	RN3
+Baseado na **ISO-29119-3**
 
-ID	Condição de Teste	Prioridade
+## Requisitos Testados
+- RN3
 
-1	Não permitir registrar consumo de alimentos inexistentes	Alta
-2	Não permitir registrar consumo de alimentos com quantidade insuficiente em estoque	Média
-3	Permitir registrar consumo apenas para usuários autenticados                      	Baixa
-4	Retornar mensagem de erro amigável ao tentar consumir alimento inexistente        	Alta
-5	Retornar mensagem de erro amigável ao tentar consumir alimento sem estoque        	Alta
-6	Registrar corretamente o histórico de consumo                                      	Média
-7	Não permitir consumo se não houver login                                          	Alta
+---
+
+## Tabela de Condições de Teste
+
+| ID | Condição de Teste | Prioridade |
+|----|--------------------|------------|
+| 1 | Não permitir registrar consumo de alimentos inexistentes | Alta |
+| 2 | Não permitir registrar consumo de alimentos com quantidade insuficiente em estoque | Média |
+| 3 | Permitir registrar consumo apenas para usuários autenticados | Baixa |
+| 4 | Retornar mensagem de erro amigável ao tentar consumir alimento inexistente | Alta |
+| 5 | Retornar mensagem de erro amigável ao tentar consumir alimento sem estoque | Alta |
+| 6 | Registrar corretamente o histórico de consumo | Média |
+| 7 | Não permitir consumo se não houver login | Alta |
+
